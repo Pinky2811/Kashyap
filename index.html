@@ -7,23 +7,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal" onclick="closePhoto()">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="modalCaption"></div>
+    </div>
+
     <div class="container">
         <!-- Page 1: Intro with Code -->
         <div class="page active" id="page1">
             <h1>Happy Propose Day! 💕</h1>
             
-            <!-- <div class="code-intro">
-<span class="keyword">const</span> <span style="color: #dcdcaa;">proposeDay</span> = {
-    <span style="color: #9cdcfe;">to</span>: <span class="string">"Kashyap"</span>,
-    <span style="color: #9cdcfe;">date</span>: <span class="string">"08 Feb 2026"</span>,
-    <span style="color: #9cdcfe;">engagement</span>: <span class="string">"26 Feb 2025"</span>,
-    <span style="color: #9cdcfe;">love</span>: <span style="color: #b5cea8;">Infinity</span>,
-    <span style="color: #9cdcfe;">message</span>: <span class="string">"You are my forever! ❤️"</span>
-};
-
-<span class="comment">// Let's celebrate our love story...</span>
-            </div> -->
-
             <div class="btn-container">
                 <button class="btn" onclick="showPage(2)">Start Our Journey ❤️</button>
             </div>
@@ -35,27 +30,27 @@
             <h2>Our Beautiful Memories 📸</h2>
             
             <div class="photo-grid">
-                <div class="photo-card">
+                <div class="photo-card" onclick="openPhoto(1)">
                     <div class="photo-placeholder">💑</div>
                     <div class="photo-label">Sweet Hello</div>
                 </div>
-                <div class="photo-card">
+                <div class="photo-card" onclick="openPhoto(2)">
                     <div class="photo-placeholder">😊</div>
                     <div class="photo-label">True Smile</div>
                 </div>
-                <div class="photo-card">
+                <div class="photo-card" onclick="openPhoto(3)">
                     <div class="photo-placeholder">🌟</div>
                     <div class="photo-label">Perfect Day</div>
                 </div>
-                <div class="photo-card">
+                <div class="photo-card" onclick="openPhoto(4)">
                     <div class="photo-placeholder">💕</div>
                     <div class="photo-label">Only Us</div>
                 </div>
-                <div class="photo-card">
-                    <div class="photo-placeholder">🏠</div>
-                    <div class="photo-label">My Home</div>
+                <div class="photo-card" onclick="openPhoto(5)">
+                    <div class="photo-placeholder">💖💖</div>
+                    <div class="photo-label">Lovely</div>
                 </div>
-                <div class="photo-card">
+                <div class="photo-card" onclick="openPhoto(6)">
                     <div class="photo-placeholder">💖</div>
                     <div class="photo-label">Forever Us</div>
                 </div>
@@ -66,7 +61,7 @@
             </p>
 
             <div class="btn-container">
-                <button class="btn" onclick="showPage(3)">Read My Letter →</button>
+                <button class="btn" onclick="showPage(3)">Something Beautiful →</button>
             </div>
         </div>
 
@@ -108,13 +103,13 @@
                 
                 <div class="quiz-option" onclick="quizAnswer(1)">Obviously You</div>
                 <div class="quiz-option" onclick="quizAnswer(2)">It's Me 😎</div>
-                <div class="quiz-option" onclick="quizAnswer(3)">None of the Above  </div>
+                <div class="quiz-option" onclick="quizAnswer(3)">None of the Above</div>
            
                 <div class="quiz-result" id="quizResult"></div>
             </div>
 
             <div class="btn-container">
-                <button class="btn" onclick="showPage(5)">See Your Gifts →</button>
+                <button class="btn" id="giftBtn" style="display: none;" onclick="showPage(5)">See Your Gifts →</button>
             </div>
         </div>
 
