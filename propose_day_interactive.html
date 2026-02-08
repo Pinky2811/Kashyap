@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Propose Day, MY LOVE! 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Page 1: Intro with Code -->
+        <div class="page active" id="page1">
+            <h1>Happy Propose Day! 💕</h1>
+            
+            <!-- <div class="code-intro">
+<span class="keyword">const</span> <span style="color: #dcdcaa;">proposeDay</span> = {
+    <span style="color: #9cdcfe;">to</span>: <span class="string">"Kashyap"</span>,
+    <span style="color: #9cdcfe;">date</span>: <span class="string">"08 Feb 2026"</span>,
+    <span style="color: #9cdcfe;">engagement</span>: <span class="string">"26 Feb 2025"</span>,
+    <span style="color: #9cdcfe;">love</span>: <span style="color: #b5cea8;">Infinity</span>,
+    <span style="color: #9cdcfe;">message</span>: <span class="string">"You are my forever! ❤️"</span>
+};
+
+<span class="comment">// Let's celebrate our love story...</span>
+            </div> -->
+
+            <div class="btn-container">
+                <button class="btn" onclick="showPage(2)">Start Our Journey ❤️</button>
+            </div>
+        </div>
+
+        <!-- Page 2: Photo Gallery -->
+        <div class="page" id="page2">
+            <button class="back-btn" onclick="showPage(1)">← Back</button>
+            <h2>Our Beautiful Memories 📸</h2>
+            
+            <div class="photo-grid">
+                <div class="photo-card">
+                    <div class="photo-placeholder">💑</div>
+                    <div class="photo-label">Sweet Hello</div>
+                </div>
+                <div class="photo-card">
+                    <div class="photo-placeholder">😊</div>
+                    <div class="photo-label">True Smile</div>
+                </div>
+                <div class="photo-card">
+                    <div class="photo-placeholder">🌟</div>
+                    <div class="photo-label">Perfect Day</div>
+                </div>
+                <div class="photo-card">
+                    <div class="photo-placeholder">💕</div>
+                    <div class="photo-label">Only Us</div>
+                </div>
+                <div class="photo-card">
+                    <div class="photo-placeholder">🏠</div>
+                    <div class="photo-label">My Home</div>
+                </div>
+                <div class="photo-card">
+                    <div class="photo-placeholder">💖</div>
+                    <div class="photo-label">Forever Us</div>
+                </div>
+            </div>
+
+            <p style="text-align: center; color: #333; margin: 20px 0;">
+                Every moment with you is a treasure. These memories are just the beginning of our forever! 💝
+            </p>
+
+            <div class="btn-container">
+                <button class="btn" onclick="showPage(3)">Read My Letter →</button>
+            </div>
+        </div>
+
+        <!-- Page 3: Letter -->
+        <div class="page" id="page3">
+            <button class="back-btn" onclick="showPage(2)">← Back</button>
+            <h2>A Letter For You 💌</h2>
+            
+            <div class="letter-box">
+                <p><strong>My Dearest LOVE,</strong></p>
+                
+                <p>Thank you for being my person. I want to hold your hand through every season of life. You are my home. You are my everything, and I love you so much.</p>
+                
+                <p>As the same as you are and no sorry for irritating you. No one can replace you from my heart, or always in my heart.</p>
+                
+                <p>I love you more than words can say. ❤️ No matter where life takes us, my heart will always choose you. Thank you for being my peace, my smile, my love.</p>
+                
+                <p>This Valentine's Day and every day after, I'm grateful to call you mine.</p>
+                
+                <div class="signature">Forever yours, ❤️</div>
+                
+                <div style="text-align: center; margin-top: 20px;">
+                    <span class="date-badge">Since 26 Feb 2025</span>
+                </div>
+            </div>
+
+            <div class="btn-container">
+                <button class="btn" onclick="showPage(4)">Take a Fun Quiz →</button>
+            </div>
+        </div>
+
+        <!-- Page 4: Quiz -->
+        <div class="page" id="page4">
+            <button class="back-btn" onclick="showPage(3)">← Back</button>
+            <h2>Quiz for You 😘</h2>
+            
+            <div class="quiz-container">
+                <div class="quiz-question">Who is the absolute 'Boss' in this relationship? 🤭</div>
+                
+                <div class="quiz-option" onclick="quizAnswer(1)">Obviously You</div>
+                <div class="quiz-option" onclick="quizAnswer(2)">It's Me 😎</div>
+                <div class="quiz-option" onclick="quizAnswer(3)">None of the Above  </div>
+           
+                <div class="quiz-result" id="quizResult"></div>
+            </div>
+
+            <div class="btn-container">
+                <button class="btn" onclick="showPage(5)">See Your Gifts →</button>
+            </div>
+        </div>
+
+        <!-- Page 5: Gifts -->
+        <div class="page" id="page5">
+            <button class="back-btn" onclick="showPage(4)">← Back</button>
+            <h2>Something for You 🎁</h2>
+            
+            <div class="gifts-grid">
+                <div class="gift-box" onclick="showGift(1)">
+                    <div class="gift-icon">💝</div>
+                    <div class="gift-label">Gift 1</div>
+                </div>
+                <div class="gift-box" onclick="showGift(2)">
+                    <div class="gift-icon">🎀</div>
+                    <div class="gift-label">Gift 2</div>
+                </div>
+                <div class="gift-box" onclick="showGift(3)">
+                    <div class="gift-icon">🌹</div>
+                    <div class="gift-label">Gift 3</div>
+                </div>
+            </div>
+
+            <div class="gift-message" id="giftMessage"></div>
+
+            <div class="btn-container">
+                <button class="btn" onclick="showPage(6)">One Final Question... →</button>
+            </div>
+        </div>
+
+        <!-- Page 6: Final Question -->
+        <div class="page" id="page6">
+            <button class="back-btn" onclick="showPage(5)">← Back</button>
+            
+            <div class="final-message">
+                <div class="cute-bear pulse">🧸</div>
+                <h2>Will you be mine? 🥺</h2>
+                <p>Life is an incredible journey, and I want to spend every single second of it with you.</p>
+                
+                <div class="btn-container" style="margin-top: 30px;">
+                    <button class="btn" onclick="yesAnswer()">YES ❤️</button>
+                    <button class="btn btn-blue" onclick="noAnswer()">NO 💔</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 7: Final YES Page -->
+        <div class="page" id="page7">
+            <div class="final-message">
+                <h1 class="pulse">🎉 Yay! 🎉</h1>
+                <div class="cute-bear">🧸💕</div>
+                <p><strong>I knew you'd say yes!</strong></p>
+                <p class="emoji-large">You make my heart so happy! 💖</p>
+                <p>Every day with you is a blessing. You're my person, my love, my everything!</p>
+                <p style="font-size: 1.5em; margin-top: 20px;">I LOVE YOU! ❤️❤️❤️</p>
+                <div style="margin-top: 20px;">
+                    <span class="date-badge">Forever & Always</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 8: NO Page (Joke) -->
+        <div class="page" id="page8">
+            <div class="final-message">
+                <div class="cute-bear">🥺</div>
+                <h2>Are You Sure? 🥺</h2>
+                <p>Think again... Life is an incredible journey, and I want to spend every single second of it with you.</p>
+                
+                <div class="btn-container" style="margin-top: 30px;">
+                    <button class="btn" onclick="yesAnswer()">YES ❤️</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
